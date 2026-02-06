@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio id="bgm" src="music.mp3" loop></audio>
+
+<section class="page active" id="page1">
+  <h1>Hey Beautiful 🌹</h1>
+  <button onclick="nextPage(2)">Tap to Begin</button>
+</section>
+
+<section class="page" id="page2">
+  <h1>Your Smile = My Happiness 💕</h1>
+  <button onclick="nextPage(3)">Next</button>
+</section>
+
+<section class="page" id="page3">
+  <h1>You Make My World Bloom 🌸</h1>
+  <input type="file" accept="image/*" onchange="loadImage(event)">
+  <img id="preview">
+  <button onclick="nextPage(4)">Final Surprise</button>
+</section>
+
+<section class="page" id="page4">
+  <h1>I Love You ❤️</h1>
+  <p class="msg">Forever & Always</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
